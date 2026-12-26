@@ -1,0 +1,179 @@
+FBCC (Fight Big Commercial Companies) Public License
+Version 1.2
+
+Copyright (c) [2026-2027] [GUCHIDENKO-COMMITS, Ярослав Мельников]
+
+PREAMBLE
+
+FBCC is an open, copyleft, non-commercial license created for indie
+developers, musicians, filmmakers, and creative communities. It is designed
+to keep creative works free, open-source, and protected from corporate
+exploitation, while allowing indie creators and AI projects to use, remix,
+and build upon covered works under the conditions below.
+
+By using, copying, modifying, distributing, or otherwise exploiting a work
+licensed under FBCC, You agree to be bound by this License. If You do not
+agree, You may not use the Work.
+
+1. DEFINITIONS
+
+"Work" means any creative work, software, game, film, music, artwork, asset,
+documentation, or other material licensed under this License.
+
+"Source Materials" means the preferred editable form of the Work, including,
+where applicable: source code, game engine projects, DAW files, stems, MIDI,
+layered assets, project files, and other editable formats. Compiled binaries,
+final renders, and other non-editable outputs are not sufficient as Source
+Materials.
+
+"Derivative Work" means any work based on, adapted from, remixed from, or
+otherwise incorporating the Work or any part of it.
+
+"AI Model" means any machine learning model, neural network, generative
+system, or similar AI system trained on, fine-tuned with, or otherwise
+derived from the Work.
+
+"Commercial Use" means any use primarily intended for or directed toward
+commercial advantage or monetary compensation, except as expressly permitted
+by this License.
+
+"Digital Monetization" means selling copies, subscriptions, paid DLCs,
+microtransactions, paywalls, ad-supported distribution, or embedding any
+advertisements in connection with the Work or a Derivative Work.
+
+"Physical Merchandise" means physical goods such as T-shirts, stickers,
+posters, and similar items.
+
+"Voluntary Donations" means optional payments such as Patreon, Boosty, Ko-fi,
+or similar support mechanisms.
+
+"Original Author" means the person or entity identified as the original
+author of the Work in the CREDITS / AUTHORS file or equivalent notice.
+
+"Contributor" means any person or entity whose patch, code, asset, or other
+contribution is accepted into the Work.
+
+"You" means any person or entity exercising rights under this License.
+
+2. GRANT OF RIGHTS
+
+Subject to the terms and conditions of this License, the Original Author
+grants You a worldwide, royalty-free, non-exclusive, perpetual license to:
+
+a) use, copy, reproduce, and distribute the Work;
+b) modify, remix, adapt, and create Derivative Works;
+c) train, fine-tune, or otherwise use AI Models on the Work;
+d) include the Work in indie games, films, music projects, and other
+   creative projects;
+e) publicly display, perform, broadcast, and communicate the Work;
+
+provided that the resulting project, Derivative Work, or AI Model remains
+completely free and complies with this License.
+
+3. OPEN SOURCE AND EDITABLE FORMATS
+
+Source Materials must remain publicly available in an editable form. It is
+not sufficient to distribute only compiled binaries, final renders, or other
+non-editable outputs. Anyone receiving the Work or a Derivative Work must be
+able to access, study, modify, and redistribute the Source Materials under
+the terms of this License.
+
+4. FREE FOR INDIE AND AI PROJECTS
+
+Anyone may freely use, remix, train AI models on, or include FBCC works in
+indie games, films, and creative projects, provided that the resulting
+project or AI Model remains completely free and is not subject to Digital
+Monetization or Commercial Use prohibited by this License.
+
+5. ZERO DIGITAL MONETIZATION AND ADS
+
+Selling copies, subscriptions, paid DLCs, microtransactions, paywalls, or
+embedding any advertisements is strictly prohibited. You may not charge for
+access to the Work or any Derivative Work in digital form, and You may not
+place the Work or any Derivative Work behind a paywall.
+
+6. PHYSICAL MERCHANDISE AND VOLUNTARY DONATIONS
+
+Creators may sell Physical Merchandise and accept Voluntary Donations.
+Voluntary Donations must be strictly voluntary. Donations must not be
+mandatory, must not lock gameplay or features, and must not hide content
+behind paywalls.
+
+7. STREAMING AND CONTENT CREATION
+
+YouTubers, streamers, reviewers, and other content creators may broadcast,
+review, and monetize videos featuring the Work or Derivative Works, provided
+that proper credit is given to the Original Author and, where applicable,
+Contributors.
+
+8. STRICT COPYLEFT / SHARE-ALIKE
+
+Any Derivative Work, including any derivative game, software, film, music
+project, or AI Model that uses FBCC materials, must remain non-commercial and
+ad-free, and must release its Source Materials under the FBCC License.
+
+Violating these rules automatically revokes Your license to use the Work and
+any Derivative Work.
+
+9. OPEN COLLABORATION AND SMART CREDITS
+
+Anyone may submit patches, code, assets, or other contributions. Every
+accepted Contributor must be credited in the CREDITS / AUTHORS file or an
+equivalent notice.
+
+Once a project exceeds 20 Contributors, individual names may be replaced with
+a single unified credit line:
+
+"Thanks to all contributors"
+
+The Original Author's credit must always remain.
+
+10. ATTRIBUTION AND REDISTRIBUTION
+
+When distributing the Work or a Derivative Work, You must:
+
+a) include this License or a clear reference to it;
+b) preserve copyright, license, and attribution notices;
+c) credit the Original Author and Contributors as required by Section 9;
+d) provide Source Materials in editable form as required by Section 3.
+
+11. CONTRIBUTIONS
+
+By submitting a patch, code, asset, or other contribution for inclusion in
+the Work, You agree that the contribution may be distributed under this
+License and that Your name or alias may be listed in the CREDITS / AUTHORS
+file. Nothing in this section requires You to assign copyright to the
+Original Author.
+
+12. TERMINATION
+
+Your rights under this License terminate automatically if You violate any
+term of this License. Upon termination, You must stop using the Work and any
+Derivative Work and destroy or remove copies in Your possession or control,
+except where applicable law requires otherwise.
+
+13. NO WARRANTY
+
+THE WORK IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE, TITLE, AND NON-INFRINGEMENT. THE ORIGINAL
+AUTHOR DOES NOT WARRANT THAT THE WORK WILL BE ERROR-FREE, SECURE, OR
+SUITABLE FOR ANY PARTICULAR PURPOSE.
+
+14. LIMITATION OF LIABILITY
+
+TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, THE ORIGINAL AUTHOR SHALL
+NOT BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL,
+OR PUNITIVE DAMAGES, INCLUDING BUT NOT LIMITED TO LOSS OF DATA, LOSS OF
+PROFITS, BUGS, ERRORS, OR DAMAGES ARISING FROM THE USE OF THE WORK. THE
+ORIGINAL AUTHOR IS NOT LIABLE FOR ANY DAMAGES, BUGS, OR ILLEGAL ACTIONS
+COMMITTED BY PIRATES OR THIRD PARTIES.
+
+15. LICENSE VERSION
+
+This License is FBCC Public License Version 1.2. The Original Author may
+publish updated versions of this License. Unless expressly stated otherwise,
+a Work licensed under FBCC v1.2 may continue to be used under the terms of
+FBCC v1.2.
+
+END OF FBCC PUBLIC LICENSE v1.2
